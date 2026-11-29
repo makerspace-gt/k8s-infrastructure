@@ -8,7 +8,7 @@ spec:
   chart:
     spec:
       chart: netbox
-      version: "8.3.115"
+      version: "8.3.116"
       sourceRef:
         kind: HelmRepository
         name: netbox-community
